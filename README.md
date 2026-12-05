@@ -2,7 +2,7 @@
 
 Spiritual Objectivism joins the discipline of reason with the practice of attunement, projecting the chaos of incomplete impressions through the ancient and numerical archetypes of mysticism, then refining those approximations to bring body and mind into closer alignment with objective truth.
 
-[![Temple of Spiritual Objectivism](https://leweyg.github.io/temple_world/content/images/spiritual_objectivist_temple_v0.5.jpg)](#principles)
+[![Temple of Spiritual Objectivism](https://leweyg.github.io/temple_world/content/images/spiritual_objectivist_temple_v0.5.jpg)](https://leweyg.github.io/temple_world/index.html)
 *Concept art from the [Spiral Grid](#story) fictional eutopian future, showing the five-fold Temple of Spiritual Objectivism.*
 
 Our mathematical symbol is the **dot product**: many paired contributions gathered into one weighted result. Feel it as the pressure beneath your feet as you find your balance, or the portion of a force or breath which carries you in your chosen direction. Within AI, picture a vector of signals meeting a vector of weights: each contribution takes its place in the resulting sum. This embodies a glimpse of our five principles: many dimensions participate in one reality; values give weight to action; archetypes orient impressions toward reason; sovereign beings bring distinct priorities into cooperation; and each next step gives intention a concrete expression. Let the breath carry the rhythmic gathering, integration and action, and then compassionatly attend to what the world returns, back-propagating refinements to your inner alignment.
@@ -31,7 +31,7 @@ I’m grateful for and thank them for what each has taught me, having found deep
 7. [Fiction](#fiction) 
 8. [Story](#story) ([read↗](https://leweyg.github.io/jclassicrpg/))
 9. [Game](#game) ([play↗](https://leweyg.github.io/jclassicrpg/play.html))
-10. [Temple](#temple) ([enter↗](https://leweyg.github.io/temple_world/about.html))
+10. [Temple](#temple) ([enter↗](https://leweyg.github.io/temple_world/index.html))
 11. [Conclusion](#conclusion)
 
 
@@ -598,9 +598,9 @@ The [Game section](https://github.com/leweyg/jclassicrpg/blob/main/README.md#gam
 
 ## Temple
 
-[Temple World↗](https://leweyg.github.io/temple_world/about.html) is intended as my ultimate expression of [Spiritual Objectivism](#introduction) and the interactive fictional universe described above. Its central temple draws on Kalachakra, a Buddhist temple design. The temple reflects the five-fold path described in [Correspondences](#correspondences), expressing Body, Speech, Mind, Wisdom, and Bliss as architectural levels, layers within a software program, and gameplay mechanics.
+[Temple World↗](https://leweyg.github.io/temple_world/index.html) is intended as my ultimate expression of [Spiritual Objectivism](#introduction) and the interactive fictional universe described above. Its central temple draws on Kalachakra, a Buddhist temple design. The temple reflects the five-fold path described in [Correspondences](#correspondences), expressing Body, Speech, Mind, Wisdom, and Bliss as architectural levels, layers within a software program, and gameplay mechanics.
 
-[![Temple of Spritual Objectivism](https://leweyg.github.io/temple_world/content/images/spiritual_objectivist_temple_v0.5.jpg)](https://leweyg.github.io/temple_world/about.html)
+[![Temple of Spritual Objectivism](https://leweyg.github.io/temple_world/content/images/spiritual_objectivist_temple_v0.5.jpg)](https://leweyg.github.io/temple_world/index.html)
 
 The [central temple design](https://leweyg.github.io/temple_world/about.html) connects the five-fold path to software and play. Read upward from Body to Bliss, the following table traces an ascent from embodied action toward integration; the philosophical connections follow [Correspondences](#correspondences).
 
